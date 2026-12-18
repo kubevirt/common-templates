@@ -1,5 +1,12 @@
 # kubevirt/common-templates
 
+> [!WARNING]
+> **Deprecation notice:** This repository is deprecated and no longer maintained.
+> It will not receive further updates, and its use for new deployments is
+> discouraged. Please refer to the [KubeVirt user guide on VM templates](https://kubevirt.io/user-guide/user_workloads/vm_templates)
+> and to [kubevirt/virt-template](https://github.com/kubevirt/virt-template)
+> instead.
+
 A set of (meta-)Templates to create KubeVirt VMs.
 
 ## Overview
